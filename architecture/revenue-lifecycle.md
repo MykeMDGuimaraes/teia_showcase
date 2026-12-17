@@ -1,6 +1,6 @@
 # Revenue lifecycle: TEIA
 
-The seven-phase model creates a common vocabulary for product, revenue and customer operations. A phase should have an accountable owner, a measurable exit criterion, and an explicit handoff. The table is a portfolio-level interpretation, not a production rule configuration.
+The methodology handout expands TEIA as “Tridimensional Enterprise Inteligente Application” (original wording). It describes a method for governing agent teams across strategy, operations and customer relationships, rather than an individual software product. The seven-phase model creates a common vocabulary for product, revenue and customer operations. A phase should have an accountable owner, a measurable exit criterion, and an explicit handoff. The table is a portfolio-level interpretation, not a production rule configuration.
 
 ```mermaid
 flowchart LR
@@ -27,3 +27,9 @@ Jhon is OP0, a transversal coordination role, and governance is not restricted t
 ## Design implication
 
 A language model can help collect or interpret evidence, but a transition should be represented by a traceable business fact or approved decision. The phase model makes gaps visible rather than hiding them behind a conversational success message.
+
+## Lifecycle and health are distinct dimensions
+
+The methodology's three business dimensions (strategy, operations and relationship) organize the operating model. The seven lifecycle phases describe business maturity and movement. The customer health model separately aggregates engagement, satisfaction and impact; it is not a score averaged over OP1–OP7. Historical pilot verticals represent implementation roles, not a substitute for the phase model.
+
+See [Case 08](../cases/08-customer-lifecycle-intelligence.md) for the assessed evolution of the Health Score and its coverage rules.
