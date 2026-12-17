@@ -4,7 +4,9 @@
 
 An architecture and product portfolio by **Maycon Guimarães**, based on the development of the DIA Solutions ecosystem.
 
-TEIA combines a revenue lifecycle methodology, specialized AI agents, a multi-tenant operations control plane, and an engineering delivery system that keeps people accountable for decisions and external effects. It is not a single chatbot or a single monolithic agent.
+TEIA combines a revenue lifecycle methodology, specialized AI agents, a multi-tenant operations control plane, enterprise knowledge architecture, customer lifecycle intelligence, and a governed engineering delivery system. It is not a single chatbot or a single monolithic agent.
+
+**v2 · December 2026:** the internal methodology and historical wiki were reconciled with selected versioned implementation, tests and CI. Three new cases trace the evolution from individual agents to reusable platform capabilities, semantic contracts and evidence-aware business metrics.
 
 > **Portfolio scope:** This repository contains a curated architecture narrative and original, standalone demonstrations with synthetic data. Production source code, client data, credentials, live configurations and proprietary prompts are intentionally excluded. The demonstrations illustrate design principles; they are not production implementations or claims of business results.
 
@@ -23,6 +25,10 @@ flowchart TB
       D["Deterministic engines<br/>rules · evidence · decisions"]
       M["Communication adapters<br/>authorized channels"]
     end
+    subgraph INT["Enterprise intelligence"]
+      K["Knowledge architecture<br/>ontology · provenance"]
+      C["Customer health<br/>score · coverage"]
+    end
     F["Governed engineering<br/>specifications · tests · review"]
     H --> T
     H --> S
@@ -32,6 +38,9 @@ flowchart TB
     A --> D
     A --> M
     D --> T
+    K -.->|Vocabulary| J
+    T --> C
+    C -.->|Exception evidence| J
     J -.->|"authorized observations"| RUN
     F -.->|"reviewed releases"| CTRL
 ```
@@ -54,7 +63,7 @@ OP0 (Jhon) supports the cross-cutting operational layer. The patrons designate b
 
 [Explore the revenue lifecycle](architecture/revenue-lifecycle.md) · [Read the system architecture](architecture/system-overview.md)
 
-## Selected engineering cases
+## Selected engineering and product cases
 
 | Case | Engineering question | Evidence level |
 |---|---|---|
@@ -63,25 +72,31 @@ OP0 (Jhon) supports the cross-cutting operational layer. The patrons designate b
 | [SOL ↔ Jhon Operations Spine](cases/03-sol-jhon-operations-spine.md) | How can two systems exchange work and verifiable evidence without transferring authority? | Implemented protocol; historical executed cycle documented |
 | [Governed agentic engineering](cases/04-governed-agentic-engineering.md) | How do planning, implementation, QA, cost controls and human review coexist? | Implemented pipeline; autonomous execution paused in source documentation |
 | [Auditable agentic GTM](cases/05-auditable-gtm.md) | How can commercial actions remain attributable, idempotent and permission-bound? | Implemented rule engine; synthetic scenarios and CI observed |
+| [Enterprise knowledge architecture](cases/06-enterprise-knowledge-architecture.md) | How can agents share typed concepts, link decisions to evidence and avoid confusing vocabulary with fresh facts? | Versioned ontology; runtime glossary; freshness gap reproduced |
+| [Multi-tenant agent platform](cases/07-multi-tenant-agent-platform.md) | How can a pilot become repeatable provisioning and contract-driven configuration? | Wizard, transactional provisioning, scoped RPCs and tests inspected |
+| [Customer lifecycle intelligence](cases/08-customer-lifecycle-intelligence.md) | How can health metrics differentiate missing data, partial evidence and poor performance? | Versioned SQL, read model, runtime checks and CI observed |
 
 Evidence is time-bounded. See the [evidence register](evidence/README.md) for what was reviewed and what is not claimed.
 
-## Run the reference demonstration
+## Run the reference demonstrations
 
 Python 3.11+; standard library only. No network, credentials, LLM or cloud account needed.
 
 ```bash
 python -m demo.scenario
+python -m demo.intelligence_scenario
 python -m unittest discover -s tests -v
 ```
 
-The demo combines deterministic qualification, exact-content approval, tenant-scoped authority, a tamper-evident event chain, idempotency and reconciliation of an uncertain effect. All inputs and destinations are fictional. [Demo specification and limitations](demo/README.md).
+The first demo combines deterministic qualification, exact-content approval, tenant-scoped authority, a tamper-evident event chain, idempotency and reconciliation. The second models typed knowledge, provenance-sensitive metrics and customer health with explicit measurement coverage. Both use entirely synthetic data. **34 automated tests passed locally**, including all 17 tests from v1. [Demo specifications and limitations](demo/README.md).
 
 ## Design principles
 
 - **Business outcomes first:** an agent has a defined scope, handoff and consumer.
 - **Models propose; policy decides:** deterministic validation and explicit approval control consequential actions.
 - **Configuration is a contract:** interfaces, identities and states are versioned.
+- **Semantics and evidence are separate:** shared vocabulary is versioned; current facts require observation.
+- **Unknown is not zero:** expose measurement coverage before interpreting a score.
 - **Observed is not achieved:** distinguish an implementation, a successful test, a live deployment and a measured outcome.
 - **Human accountability:** scoped authority, visible refusals, reviewable changes, and ownership of external effects.
 
