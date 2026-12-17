@@ -1,104 +1,55 @@
-# TEIA — Agentic Business Operations
+# TEIA — Building AI-Native Organizations
 
-**How business strategy becomes observable, governed execution across an AI-enabled organization.**
+**Where business strategy meets agentic intelligence.**
 
-An architecture and product portfolio by **Maycon Guimarães**, based on the development of the DIA Solutions ecosystem.
+**Maycon Guimarães — Intelligent Solutions Architect**
 
-TEIA combines a revenue lifecycle methodology, specialized AI agents, a multi-tenant operations control plane, enterprise knowledge architecture, customer lifecycle intelligence, and a governed engineering delivery system. It is not a single chatbot or a single monolithic agent.
+TEIA is an AI-native business operations initiative developed at DIA Solutions. It brings together people, AI agents and intelligent automation around business objectives, decision support and accountable execution.
 
-**v2 · December 2026:** the internal methodology and historical wiki were reconciled with selected versioned implementation, tests and CI. Three new cases trace the evolution from individual agents to reusable platform capabilities, semantic contracts and evidence-aware business metrics.
+This is a portfolio of implementation-backed work in product strategy and solutions architecture. My focus is not AI adoption for its own sake: it is addressing business problems through intelligent systems and designing capabilities that organizations can put to work responsibly.
 
-> **Portfolio scope:** This repository contains a curated architecture narrative and original, standalone demonstrations with synthetic data. Production source code, client data, credentials, live configurations and proprietary prompts are intentionally excluded. The demonstrations illustrate design principles; they are not production implementations or claims of business results.
+## The business challenge
 
-## Architecture at a glance
+Many businesses adopt AI through isolated tools and automations. Individual tasks may improve while the organization still struggles to connect priorities, customer needs, operational execution and accountability.
+
+TEIA approaches that challenge as a product and operating-model problem: align intelligence with business goals, coordinate specialized capabilities and keep people accountable for consequential decisions.
 
 ```mermaid
-flowchart TB
-    H["Human leadership<br/>strategy · scope · approval"]
-    subgraph CTRL["Management and control"]
-      T["Torre RevOps<br/>contracts · telemetry · health"]
-      S["SOL<br/>executive planning"]
-      J["Jhon / OP0<br/>operational coordination"]
-    end
-    subgraph RUN["Specialized execution"]
-      A["Revenue operators<br/>OP1–OP7"]
-      D["Deterministic engines<br/>rules · evidence · decisions"]
-      M["Communication adapters<br/>authorized channels"]
-    end
-    subgraph INT["Enterprise intelligence"]
-      K["Knowledge architecture<br/>ontology · provenance"]
-      C["Customer health<br/>score · coverage"]
-    end
-    F["Governed engineering<br/>specifications · tests · review"]
-    H --> T
-    H --> S
-    H --> F
-    S <-->|"operations spine"| J
-    T <-->|"agent contracts / telemetry"| A
-    A --> D
-    A --> M
-    D --> T
-    K -.->|Vocabulary| J
-    T --> C
-    C -.->|Exception evidence| J
-    J -.->|"authorized observations"| RUN
-    F -.->|"reviewed releases"| CTRL
+flowchart LR
+    A["Business goals"] --> B["AI-enabled operations"]
+    B --> C["Decision and action support"]
+    C --> D["Human review and learning"]
+    D -.-> A
 ```
 
-This is a conceptual system map. It groups responsibilities and interface patterns; it does not assert that every illustrated link is running today.
+*Conceptual business model; not a production architecture diagram.*
 
-## A methodology, not just an agent catalog
+## Selected work
 
-| Phase | Patron | Business outcome |
-|:--|:--|:--|
-| OP1 | Apolo | Discovery |
-| OP2 | Atena | Engagement and qualification |
-| OP3 | Hermes | Conversion |
-| OP4 | Héstia | Onboarding |
-| OP5 | Hefesto | Delivery and impact |
-| OP6 | Hera | Retention |
-| OP7 | Zeus | Expansion |
-
-OP0 (Jhon) supports the cross-cutting operational layer. The patrons designate business responsibilities, not a claim that all seven phases currently have autonomous production agents. The personal career assistant Hermes is separate from the business phase.
-
-[Explore the revenue lifecycle](architecture/revenue-lifecycle.md) · [Read the system architecture](architecture/system-overview.md)
-
-## Selected engineering and product cases
-
-| Case | Engineering question | Evidence level |
+| Case | Business challenge | What it demonstrates |
 |---|---|---|
-| [Torre RevOps](cases/01-revops-control-plane.md) | How can heterogeneous agent runtimes be configured and observed through one control plane? | Versioned implementation; CI observed |
-| [Jhon](cases/02-jhon-operational-assistant.md) | How can a cross-functional assistant distinguish conversation, evidence and authorized action? | Runtime implementation; CI observed |
-| [SOL ↔ Jhon Operations Spine](cases/03-sol-jhon-operations-spine.md) | How can two systems exchange work and verifiable evidence without transferring authority? | Implemented protocol; historical executed cycle documented |
-| [Governed agentic engineering](cases/04-governed-agentic-engineering.md) | How do planning, implementation, QA, cost controls and human review coexist? | Implemented pipeline; autonomous execution paused in source documentation |
-| [Auditable agentic GTM](cases/05-auditable-gtm.md) | How can commercial actions remain attributable, idempotent and permission-bound? | Implemented rule engine; synthetic scenarios and CI observed |
-| [Enterprise knowledge architecture](cases/06-enterprise-knowledge-architecture.md) | How can agents share typed concepts, link decisions to evidence and avoid confusing vocabulary with fresh facts? | Versioned ontology; runtime glossary; freshness gap reproduced |
-| [Multi-tenant agent platform](cases/07-multi-tenant-agent-platform.md) | How can a pilot become repeatable provisioning and contract-driven configuration? | Wizard, transactional provisioning, scoped RPCs and tests inspected |
-| [Customer lifecycle intelligence](cases/08-customer-lifecycle-intelligence.md) | How can health metrics differentiate missing data, partial evidence and poor performance? | Versioned SQL, read model, runtime checks and CI observed |
+| [AI-native product strategy](cases/01-ai-native-product-strategy.md) | Move beyond disconnected AI experiments | Product thinking, operating-model design and repeatability |
+| [Enterprise AI architecture](cases/02-enterprise-ai-architecture.md) | Coordinate diverse AI capabilities around shared objectives | Solutions architecture, interoperability and platform thinking |
+| [Revenue and business intelligence](cases/03-revenue-business-intelligence.md) | Give decision-makers meaningful visibility into customer journeys | Revenue operations, product analytics and evidence-aware prioritization |
+| [Responsible AI execution](cases/04-responsible-ai-execution.md) | Use AI to support execution without losing accountability | Human oversight, operational governance and delivery leadership |
 
-Evidence is time-bounded. See the [evidence register](evidence/README.md) for what was reviewed and what is not claimed.
+## What this portfolio demonstrates
 
-## Run the reference demonstrations
+- **Product judgment:** start with a business problem, define the intended outcome and choose where AI is appropriate.
+- **Systems thinking:** connect specialist capabilities into a coherent operating model rather than optimize them in isolation.
+- **Commercial awareness:** distinguish a promising opportunity, a customer-relevant signal and verified impact.
+- **Execution discipline:** use evidence, review and ownership to support responsible delivery.
 
-Python 3.11+; standard library only. No network, credentials, LLM or cloud account needed.
+[View an illustrative business experience](portfolio/illustrative-experience.md) · [Evidence and scope](portfolio/evidence.md)
 
-```bash
-python -m demo.scenario
-python -m demo.intelligence_scenario
-python -m unittest discover -s tests -v
-```
+## About Maycon
 
-The first demo combines deterministic qualification, exact-content approval, tenant-scoped authority, a tamper-evident event chain, idempotency and reconciliation. The second models typed knowledge, provenance-sensitive metrics and customer health with explicit measurement coverage. Both use entirely synthetic data. **34 automated tests passed locally**, including all 17 tests from v1. [Demo specifications and limitations](demo/README.md).
+Intelligent solutions architect with an entrepreneurial background at DIA Solutions, working at the intersection of product strategy, AI-enabled operations and systems architecture. This portfolio documents work undertaken in that ecosystem, including collaborative delivery.
 
-## Design principles
+For conversations about AI-native product leadership, enterprise solutions or forward-deployed innovation, these cases provide a starting point for discussing design choices, execution and trade-offs. Additional evidence can be shared selectively when authorized.
 
-- **Business outcomes first:** an agent has a defined scope, handoff and consumer.
-- **Models propose; policy decides:** deterministic validation and explicit approval control consequential actions.
-- **Configuration is a contract:** interfaces, identities and states are versioned.
-- **Semantics and evidence are separate:** shared vocabulary is versioned; current facts require observation.
-- **Unknown is not zero:** expose measurement coverage before interpreting a score.
-- **Observed is not achieved:** distinguish an implementation, a successful test, a live deployment and a measured outcome.
-- **Human accountability:** scoped authority, visible refusals, reviewable changes, and ownership of external effects.
+[Contribution and attribution](CONTRIBUTIONS.md)
 
-[Governance and publication boundary](governance/README.md) · [Contribution and attribution](CONTRIBUTIONS.md)
+---
 
+This is a curated business and architecture showcase, not an implementation manual. Proprietary methods, customer information, operational playbooks and production code are intentionally excluded. Illustrative examples are clearly identified; no quantified business outcomes are asserted without supporting evidence.
