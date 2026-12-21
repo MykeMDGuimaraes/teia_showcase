@@ -1,10 +1,12 @@
 # TEIA — Building AI-Native Organizations
 
-**Where business strategy meets agentic intelligence.**
+**Tridimensional Enterprise Intelligence Application**
+
+*Where business strategy meets agentic intelligence.*
 
 **Maycon Guimarães — Intelligent Solutions Architect**
 
-TEIA is an AI-native business operations initiative developed at DIA Solutions. It brings together people, AI agents and intelligent automation around business objectives, decision support and accountable execution.
+TEIA is an AI-native business methodology developed at DIA Solutions, connecting three dimensions of enterprise intelligence: strategy, operations and relationships. It brings together people, AI agents and intelligent automation around business objectives, decision support and accountable execution.
 
 This is a portfolio of implementation-backed work in product strategy and solutions architecture. My focus is not AI adoption for its own sake: it is addressing business problems through intelligent systems and designing capabilities that organizations can put to work responsibly.
 
